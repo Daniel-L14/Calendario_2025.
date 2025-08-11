@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Calendario Responsive</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" id="calendarApp">
+    <header class="header">
+      <button id="prevBtn" class="nav" aria-label="Mes anterior">‹</button>
+      <div class="title">
+        <div id="monthYear" class="month-year" aria-live="polite">--</div>
+        <button id="todayBtn" class="today-btn" aria-label="Ir a hoy">Hoy</button>
+      </div>
+      <button id="nextBtn" class="nav" aria-label="Mes siguiente">›</button>
+    </header>
+
+    <div id="weekdayBar" class="weekday-bar" aria-hidden="false">
+      <!-- Weekday labels injected by JS -->
+    </div>
+
+    <section id="calendarGrid" class="grid" role="grid" aria-label="Calendario mensual">
+      <!-- Fecha cells injected by JS -->
+    </section>
+
+    <footer class="footer">
+      <div class="legend">
+        <span class="dot today-dot"></span> Hoy
+        <span class="dot selected-dot"></span> Seleccionada
+      </div>
+      <div id="selectedInfo" class="selected-info" aria-live="polite">Ninguna fecha seleccionada</div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
